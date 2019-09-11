@@ -1,1 +1,1 @@
-yo
+Ta en titt på [psuedo.c](https://github.com/TDT4295-2019-groupA/planning/blob/master/psuedo.c)
