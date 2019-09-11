@@ -1,1 +1,1 @@
-asdasda
+![](https://raw.githubusercontent.com/TDT4295-2019-groupA/planning/master/dist/pcb.svg)
