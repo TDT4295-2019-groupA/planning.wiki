@@ -17,6 +17,8 @@ På Y aksen har vi målingen av posisjonen til høyttalerelementet, på y aksen 
 
 Lydbølgen blir laget i form av **samples**. (Tenk på det som en *frame* i video). Disse *samplene* måler vi 44100 ganger iløpet av sekundet. Etter Nyquist sin teori betyr dette av vi kan representere lyder opp til 22.05Khz, hvilket er greit siden mennesker hører maks opptil 20KHz.
 
+CD kvalitet er 16 bit per sample - 2 bytes.
+
 ## Polytone
 
 To bølger kan kombineres ved å addere hver sample sammen:
