@@ -1,5 +1,8 @@
 # Komponenter
 
+Vår supplier:
+https://www.digikey.no
+
 Prøv å finne følgende:
 
  - DAC
@@ -8,7 +11,7 @@ Prøv å finne følgende:
  - PSU chip thingy
 
 
-# Midi Connector
+## Midi Connector
 
 Fant ingen på digikey...
 
