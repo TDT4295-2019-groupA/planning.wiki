@@ -32,6 +32,8 @@ https://www.sparkfun.com/products/9536
  - https://www.finn.no/bap/forsale/ad.html?finnkode=154902482 (80 meter unna der Peder bor) (solgt... ;( )
  - https://www.finn.no/bap/forsale/ad.html?finnkode=157426709 (Oslo)
  - https://www.finn.no/bap/forsale/ad.html?finnkode=156438593 (ikke langt unna, veldig søt, kanskje litt enkel)
+   
+   \^ Denne har ikke en MIDI port, bare usb...
 
 ### USB til MIDI kabel
 
