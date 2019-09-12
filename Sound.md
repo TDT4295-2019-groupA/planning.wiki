@@ -53,7 +53,7 @@ der n=0 er noten A midt på pianoet
 
 ## Sound Envelopes
 
-Se her: ![teachmeaudio](https://www.teachmeaudio.com/recording/sound-reproduction/sound-envelopes/)
+Se her: [teachmeaudio](https://www.teachmeaudio.com/recording/sound-reproduction/sound-envelopes/)
 
 Disse kan brukes for å gi tonene en hvis karakter
 
