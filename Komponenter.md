@@ -28,7 +28,7 @@ https://www.sparkfun.com/products/9536
 
 ### MIDI keyboard
 
- - https://www.finn.no/bap/forsale/ad.html?finnkode=154902482 (80 meter unna der Peder bor)
+ - https://www.finn.no/bap/forsale/ad.html?finnkode=154902482 (80 meter unna der Peder bor) (solgt... ;( )
  - https://www.finn.no/bap/forsale/ad.html?finnkode=157426709 (Oslo)
 
 ### USB til MIDI kabel
