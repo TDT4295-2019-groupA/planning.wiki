@@ -20,5 +20,6 @@ Dette gjør også chisel koden MYE enklere og i tilleg agnostisk til mye av midi
       (dette er fort gjort å legge til)
     
 Samtalen med FPGA må nå støtte to typer pakker:
+
     - en for å sette staten til en lydgenerator (note-on og note-off kan være den samme pakketypen, der note-off har alle verdier satt til 0)
     - en for å sette global synth state, som envelope verdier og master volumet (evt. også pitchwheels verdier per midi kanal)
