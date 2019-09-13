@@ -7,7 +7,7 @@ Prøv å finne følgende:
 
  - DAC
    - [This one](https://www.digikey.no/product-detail/en/texas-instruments/PCM5100APWR/296-36705-2-ND/3902405) or [this one](https://www.digikey.no/product-detail/en/cirrus-logic-inc/CS4344-DZZ/598-1634-ND/2024877)? The former has two channels and high sampling rate but only speaks I2C, the latter has lower sampling rate and only one channel but speaks SPI. We'll probably run with the former, since it's easy enough to dial back sampling rate and make the FPGA output I2C.
- - FPGA
+ - FPGA: (Currently XC7A100T-1FTG256C)
    - [Maybe this?](https://www.digikey.no/product-detail/en/xilinx-inc/XC7A100T-1FTG256C/122-1882-ND/3925807) It's pretty expensive though, but definitely in the upper range. [Here's the filter I used on Digikey.](https://www.digikey.no/products/en/integrated-circuits-ics/embedded-fpgas-field-programmable-gate-array/696?FV=ffec87b9%2Cfffc007a%2C402ec0%2C1f140000%2Cffe002b8&quantity=0&ColumnSort=0&page=1&stock=1&k=FPGA&pageSize=25&pkeyword=FPGA) The sheets below cover the entire range of Artix-7 anyway.
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
