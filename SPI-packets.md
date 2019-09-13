@@ -1,31 +1,41 @@
-Alt dette er definert i  [reference_implementation.c](https://github.com/TDT4295-2019-groupA/planning/blob/master/reference_implementation.c)
+# SPI packet description
 
-The following is simply *human readable*
+Dette er pakkene sendt fra mikrokontrolleren til FPGA.
+Alt er definert i [reference_implementation.c](https://github.com/TDT4295-2019-groupA/planning/blob/master/reference_implementation.c)
 
-# microcontroller_send_global_state_update
+The following is simply a bit more *human readable*.
 
-| offset | length (bytes) | name             | type   | description                                                                                     |
-|:------ |:-------------- |:---------------- |:------ |:----------------------------------------------------------------------------------------------- |
-| 0x0000 | 1              | packet_type      | int8U  | = 1 (the magic identifier for this packet type)                                                                                            |
-| 0x0001 | 1              | master_volume    | int8U  | The volume knob on PCB                                                                          |
-| 0x0005 | 4              | envelope.attack  | int32U | The attack knob on PCB,  [(see here)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound) |
-| 0x0009 | 4              | envelope.decay   | int32U | The decay knob on PCB,   [(see here)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound) |
-| 0x000b | 2              | envelope.sustain | in16S  | The sustain knob on PCB, [(see here)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound) |
-| 0x000c | 4              | envelope.release | int32U | The release knob on PCB, [(see here)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound) |
-| 0x0010 | 4 * 16         | pitchwheels[16]  | float32 x 16 * | The pitchwheel position per MIDI channel                                                                                                |
+*might* be somewhat out of date if development moves fast.
+
+
+
+## microcontroller_send_global_state_update()
+
+| offset | length (bytes) | name             | type           | description                                                                                                                                |
+|:------ |:-------------- |:---------------- |:-------------- |:------------------------------------------------------------------------------------------------------------------------------------------ |
+| 0x0000 | 1              | packet_type      | int8U          | = 1 (the magic identifier for this packet type)                                                                                            |
+| 0x0001 | 1              | master_volume    | int8U          | The volume knob on PCB                                                                                                                     |
+| 0x0005 | 4              | envelope.attack  | int32U         | The attack knob on PCB,  [(see here for envelope description)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound#sound-envelopes) |
+| 0x0009 | 4              | envelope.decay   | int32U         | The decay knob on PCB,   [(see here for envelope description)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound#sound-envelopes) |
+| 0x000b | 2              | envelope.sustain | in16S          | The sustain knob on PCB, [(see here for envelope description)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound#sound-envelopes) |
+| 0x000c | 4              | envelope.release | int32U         | The release knob on PCB, [(see here for envelope description)](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound#sound-envelopes) |
+| 0x0010 | 4 * 16         | pitchwheels[16]  | float32 x 16 * | The pitchwheel position per MIDI channel                                                                                                   |
 
 \* subject to change
 
-# microcontroller_send_generator_update(generator_index)
 
 
 
-| offset | length (bytes) | name          | type       | description                                     |
-|:------ |:-------------- |:------------- |:---------- |:----------------------------------------------- |
-| 0x0000 | 1              | packet_type   | int8U      | = 2 (the magic identifier for this packet type) |
-|        |                | enabled       | bool       |                                                 |
-|        |                | instrument    | int8u |                                                 |
-|        |                | note_index    | NoteIndex  |                                                 |
-|        |                | channel_index | uint       |                                                 |
-|        |                | velocity      | Velocity   |                                                 |
+## microcontroller_send_generator_update(int8U generator_index)
+
+| offset | length (bytes) | name                | type   | description                                                                                                                                                                         |
+|:------:|:--------------:|:------------------- |:------ |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0x0000 |       1        | packet_type         | int8U  | = 2 (the magic identifier for this packet type)                                                                                                                                     |
+| 0x0001 |       1        | reset_note_lifetime | bool   |                                                                                                                                                                                     |
+| 0x0002 |       4        | generator_index     | int32U | which generator this is an update for                                                                                                                                               |
+| 0x0006 |       1        | enabled             | bool   | Whether the generator should be making sound or not                                                                                                                                 |
+| 0x0007 |       4        | instrument          | int32U | which waveform the generator should use. Values are defined by the *enum* [Instruments](https://github.com/TDT4295-2019-groupA/planning/blob/master/reference_implementation.c#L37) |
+| 0x000b |       1        | note_index          | int8U  |                                                                                                                                                                                     |
+| 0x000c |       1        | channel_index       | int8U  |                                                                                                                                                                                     |
+| 0x000d |       1        | velocity            | int8U  |                                                                                                                                                                                     |
 
