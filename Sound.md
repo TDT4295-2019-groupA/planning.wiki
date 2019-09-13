@@ -33,6 +33,14 @@ Ved å addere flere sinuskurver sammen kan vi lage enhver bølge.
 
 Vi kan finne ut hvilke frekvenser et lydsignal består av med Fourier analyse (Matten som muliggjør fete  frequency visualizers på mp3 spilleren din)
 
+## Timbre
+
+Timbre er lydens "tekstur", en guitar og en trompet, selv om de begge spiller en A på 440Hz har forskjellig tekstur. Teksturen er definert av de harmoniske overtonene. Kort sakt: bølgeformen.
+
+For simple lydgeneratorer har vi disse kjente bølgeformene:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/1024px-Waveforms.svg.png)
+
 ## youtube
 
 [For the interested](https://www.youtube.com/watch?v=cIQ9IXSUzuM)
