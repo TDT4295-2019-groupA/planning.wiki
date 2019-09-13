@@ -12,12 +12,13 @@ Prøv å finne følgende:
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
  - EFM32:
-   - [This one looks nice.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART, 6 SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
-    - [Manufacturer page for the above](https://www.silabs.com/products/mcu/32-bit/efm32-giant-gecko-s1/device.efm32gg11b120f2048gq64).
-    - [Corresponding starter kit.](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-giant-gecko-gg11-starter-kit) ~We probably only need one or two.~ Starter kits are provided by the lecturer.
-    - [Application note.](https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf) PCB team will have to follow it religiously.
-    - [Data sheet.](https://www.silabs.com/documents/public/data-sheets/efm32gg11-datasheet.pdf) p162 for pinout
- - PSU chip thingy
+   - [This one looks nice.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
+   - [Manufacturer page for the above](https://www.silabs.com/products/mcu/32-bit/efm32-giant-gecko-s1/device.efm32gg11b120f2048gq64).
+   - [Corresponding starter kit.](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-giant-gecko-gg11-starter-kit) ~We probably only need one or two.~ Starter kits are provided by the lecturer.
+   - [Application note.](https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf) PCB team will have to follow it religiously.
+   - [Data sheet.](https://www.silabs.com/documents/public/data-sheets/efm32gg11-datasheet.pdf) p162 for pinout
+ - PSU:
+   - [This](https://www.digikey.no/product-detail/en/texas-instruments/TPS54325PWPR/296-24557-1-ND/2074508) and [this](https://www.digikey.no/product-detail/en/texas-instruments/TPS54294PWPR/296-30032-1-ND/2795677) is what was used in the PCB slides. Let's just use that.
 
 
 ## MIDI
