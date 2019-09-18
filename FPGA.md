@@ -19,4 +19,4 @@ https://wiki.archlinux.org/index.php/Xilinx_Vivado
 
 # Building and testing (wip)
 
-![](https://raw.githubusercontent.com/TDT4295-2019-groupA/planning/master/dist/build.svg)
+![](https://raw.githubusercontent.com/TDT4295-2019-groupA/planning/master/dist/build.png)
