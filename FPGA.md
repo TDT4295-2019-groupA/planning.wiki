@@ -6,6 +6,11 @@
  - [ucb-bar chisel3 wiki](https://github.com/ucb-bar/chisel3-wiki)
  - [chisel3 cheatsheet](https://pvv.ntnu.no/~pederbs/dmpro/chisel-cheatsheet3.pdf)
 
+## links:
+
+https://opencores.org/projects/i2s_interface
+https://www.xilinx.com/products/intellectual-property/audio-i2s.html
+
 # Building and testing (wip)
 
 ![](https://raw.githubusercontent.com/TDT4295-2019-groupA/planning/master/dist/build.svg)
