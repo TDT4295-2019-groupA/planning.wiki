@@ -2,5 +2,10 @@
 
 # Cisel3 resource:
 
- - [chisel3 wiki](https://github.com/ucb-bar/chisel3-wiki)
+ - [freechipsproject chisel3 wiki](https://github.com/freechipsproject/chisel3/wiki/Builtin-Operators)
+ - [ucb-bar chisel3 wiki](https://github.com/ucb-bar/chisel3-wiki)
  - [chisel3 cheatsheet](https://pvv.ntnu.no/~pederbs/dmpro/chisel-cheatsheet3.pdf)
+
+# Building and testing (wip)
+
+![](https://raw.githubusercontent.com/TDT4295-2019-groupA/planning/master/dist/build.svg)
