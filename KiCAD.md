@@ -7,7 +7,18 @@ some schematic planning here plz
 |---|---|---|
 | PB13 | HFXTAL_P | Crystal |
 | PB14 | HFXTAL_N | Crystal |
-| PC1-12 | | Reserved for buttons currently |
+| PC1 | | Reserved for buttons currently |
+| PC2 | | Reserved for buttons currently |
+| PC3 | | Reserved for buttons currently |
+| PC4 | | Reserved for buttons currently |
+| PC5 | | Reserved for buttons currently |
+| PC6 | | Reserved for buttons currently |
+| PC7 | | Reserved for buttons currently |
+| PC8 | | Reserved for buttons currently |
+| PC9 | | Reserved for buttons currently |
+| PC10 | | Reserved for buttons currently |
+| PC11 | | Reserved for buttons currently |
+| PC12 | | Reserved for buttons currently |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
