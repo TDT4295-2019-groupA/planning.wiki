@@ -40,7 +40,11 @@ our workdirectory is the folder `vivado` in the [FPGA](https://github.com/TDT429
 
 
 # constraints
-Vivado constraints fil for xilinx arty dev board:
+
+Constraints describe things like IO ports and the clock. A mapping if you may.
+
+Vivado constraints for the xilinx arty dev board:
+
 ```
 ## Arty Board Constraints
 
