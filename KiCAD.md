@@ -1,7 +1,3 @@
-some schematic planning here plz
-
-***
-
 # MCU PINS
 | Pin name | Functionality Name | Description |
 |---|---|---|
