@@ -14,8 +14,9 @@ Prøv å finne følgende:
    - [Maybe this?](https://www.digikey.no/product-detail/en/xilinx-inc/XC7A100T-1FTG256C/122-1882-ND/3925807) It's pretty expensive though, but definitely in the upper range. [Here's the filter I used on Digikey.](https://www.digikey.no/products/en/integrated-circuits-ics/embedded-fpgas-field-programmable-gate-array/696?FV=ffec87b9%2Cfffc007a%2C402ec0%2C1f140000%2Cffe002b8&quantity=0&ColumnSort=0&page=1&stock=1&k=FPGA&pageSize=25&pkeyword=FPGA) The sheets below cover the entire range of Artix-7 anyway.
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
- - EFM32:
-   - [This one looks nice.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
+ - EFM32: (New! EFM32GG11B420F2048GQ64-B)
+   - [Use this one.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B420F2048GQ64-B/336-5524-ND/9451534) Similar to the previous one, but has USB support.
+   - [~This one looks nice.~](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
    - [Manufacturer page for the above](https://www.silabs.com/products/mcu/32-bit/efm32-giant-gecko-s1/device.efm32gg11b120f2048gq64).
    - [Corresponding starter kit.](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-giant-gecko-gg11-starter-kit) ~We probably only need one or two.~ Starter kits are provided by the lecturer.
    - [Application note.](https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf) PCB team will have to follow it religiously.
