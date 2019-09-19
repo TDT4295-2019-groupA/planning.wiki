@@ -13,9 +13,26 @@ https://www.xilinx.com/products/intellectual-property/audio-i2s.html
 
 # how to get Vivado running:
 
-Ask peder for the download on slack, trust me.
+Ask for the download link on slack, trust me. (probably illegal to share publically)
 
+Run the installer. On Linux I recommend installing to `/opt/Xilinx`
+
+In linux, after finishing the install, run:
+```sh
+/opt/Xilinx/Vivado/2019.1/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_digilent.sh
+```
+
+to install usb drivers, this is not needed on windows. just make sure you
+
+The Arch guys knows their stuff if something isn't working:
 https://wiki.archlinux.org/index.php/Xilinx_Vivado
+
+- Install tutorial: https://reference.digilentinc.com/learn/software/tutorials/vivado-install-guide/start
+- Usage tutorial: https://timetoexplore.net/blog/arty-fpga-verilog-01
+
+
+
+our workdirectory is the folder `vivado` in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo
 
 # Building and testing (wip)
 
