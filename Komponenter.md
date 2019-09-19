@@ -23,6 +23,10 @@ Prøv å finne følgende:
    - [Data sheet.](https://www.silabs.com/documents/public/data-sheets/efm32gg11-datasheet.pdf) p162 for pinout
  - PSU:
    - [This](https://www.digikey.no/product-detail/en/texas-instruments/TPS54325PWPR/296-24557-1-ND/2074508) and [this](https://www.digikey.no/product-detail/en/texas-instruments/TPS54294PWPR/296-30032-1-ND/2795677) is what was used in the PCB slides. Let's just use that.
+ - Minijack:
+   - [This works and has a builtin footprint in KiCAD.](https://www.digikey.no/product-detail/en/cui-inc/SJ-3523-SMT-TR/CP-3523SJTR-ND/281297)
+ - USB-A:
+   - [This is horizontal and solderable.](https://www.digikey.no/product-detail/en/amphenol-icc-fci/87583-3010RPALF/609-4946-2-ND/4266975)
 
 
 ## MIDI
