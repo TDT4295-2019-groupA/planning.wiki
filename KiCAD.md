@@ -49,7 +49,7 @@ Pins not on this list do not physically exist on the MCU.
 | PF0 | DBG_SWCLKTCK / BOOT_TX | JTAG MCU_debug |
 | PF1 | DBG_SWDIOTMS | JTAG MCU_debug |
 | PF2 | ? | JTAG MCU_debug |
-| PF5 | USB_VBUSEN |  |
+| PF5 | USB_VBUSEN |  |
 | PF10 | USB_DM | |
 | PF11 | USB_DP | |
 | PF12 | USB_ID | "Used to detect the USB device type (A or B). Can be left unconnected if not in use" |
