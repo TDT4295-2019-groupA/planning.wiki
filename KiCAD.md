@@ -29,8 +29,8 @@ Pins not on this list do not physically exist on the MCU.
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
 | PD3 | US1_CS #1 | USART1, CS |
-| PD4 | | Unused |
-| PD5 | | Unused |
+| PD4 | done | FPGA sets this when it's done flashing and is ready for communication |
+| PD5 | program_b | Set this pin high to reflash (ie reset) the FPGA |
 | PD6 | | Unused |
 | PD7 | | Unused |
 | PD8 | | Unused |
