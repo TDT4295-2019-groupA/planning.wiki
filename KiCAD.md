@@ -1,5 +1,6 @@
 # MCU PINS
 Pins not on this list do not physically exist on the MCU.
+
 | Pin name | Functionality Name | Description |
 |---|---|---|
 | PA0 |  | Unused |
