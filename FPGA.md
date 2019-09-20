@@ -29,7 +29,9 @@ https://wiki.archlinux.org/index.php/Xilinx_Vivado
 our Vivado workdirectory is the folder `vivado` in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo
 
 
-## Visual isntall tutorial
+## Visual Vivado install tutorial
+
+Yes, all the options scare me aswell
 
 https://reference.digilentinc.com/learn/software/tutorials/vivado-install-guide/start
 
