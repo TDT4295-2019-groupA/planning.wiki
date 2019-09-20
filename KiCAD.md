@@ -1,27 +1,53 @@
 # MCU PINS
 | Pin name | Functionality Name | Description |
 |---|---|---|
+| PA0 |  | Unused |
+| PA1 |  | Unused |
+| PA2 |  | Unused |
+| PA3 |  | Unused |
+| PA4 |  | Unused |
+| PA5 |  | Unused |
+| PA12 |  | Unused |
+| PA13 |  | Unused |
+| PA14 |  | Unused |
+| PB3 |  | Unused |
+| PB4 |  | Unused |
+| PB5 |  | Unused |
+| PB6 |  | Unused |
+| PB7 |  | Unused |
+| PB8 |  | Unused |
+| PB11 |  | Unused |
 | PB13 | HFXTAL_P | Crystal |
 | PB14 | HFXTAL_N | Crystal |
-| PC1 | | Reserved for buttons currently |
-| PC2 | | Reserved for buttons currently |
-| PC3 | | Reserved for buttons currently |
-| PC4 | | Reserved for buttons currently |
-| PC5 | | Reserved for buttons currently |
-| PC6 | | Reserved for buttons currently |
-| PC7 | | Reserved for buttons currently |
-| PC8 | | Reserved for buttons currently |
-| PC9 | | Reserved for buttons currently |
-| PC10 | | Reserved for buttons currently |
-| PC11 | | Reserved for buttons currently |
-| PC12 | | Reserved for buttons currently |
+| PC4 | | Unused |
+| PC5 | | Unused |
+| PC6 | | Unused |
+| PC7 | | Unused |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
 | PD3 | US1_CS #1 | USART1, CS |
+| PD4 | | Unused |
+| PD5 | | Unused |
+| PD6 | | Unused |
+| PD7 | | Unused |
+| PD8 | | Unused |
+| PE4 | | Unused |
+| PE5 | | Unused |
+| PE6 | | Unused |
+| PE7 | | Unused |
+| PE8 | | Unused |
+| PE9 | | Unused |
+| PE10 | | Unused |
+| PE11 | | Unused |
+| PE12 | | Unused |
+| PE13 | | Unused |
+| PE14 | | Unused |
+| PE15 | | Unused |
 | PF0 | DBG_SWCLKTCK / BOOT_TX | JTAG MCU_debug |
 | PF1 | DBG_SWDIOTMS | JTAG MCU_debug |
 | PF2 | ? | JTAG MCU_debug |
+| PF5 | | Unused |
 | PF10 | USB_DM | |
 | PF11 | USB_DP | |
 | PF12 | USB_ID | "Used to detect the USB device type (A or B). Can be left unconnected if not in use" |
