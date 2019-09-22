@@ -45,9 +45,15 @@ https://timetoexplore.net/blog/arty-fpga-verilog-01
 
 Everything in this section happens in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo.
 
-tl;dr, just run `make && make upload`, settings are located in `synthesizer/config.sh`
+tl;dr, just run:
 
-`sbt`, Vivado installed in `/opt/Xilinx`, `yosys` and `firrtl` are required for the whole flow to work
+```sh
+make && make upload
+```
+
+Our settings are located in `synthesizer/config.sh`
+
+`sbt`, `yosys`, `firrtl` and Vivado installed in `/opt/Xilinx` is required for this whole flow to work
 
 ## tests
 
@@ -56,8 +62,6 @@ sbt test
 ```
 
 ## dump the FIRRTL HDL description
-
-in the 
 
 ```sh
 sbt run
@@ -97,31 +101,4 @@ Constraints describe things like IO ports and the clock. A mapping if you may.
 
 The sane format to use here would be the .ucf (User Constrains File) file format, but Vivado is old and proprietary and therefore uses .xdc instead
 
-Here are the constraints for the Xilinx Arty dev board:
-
-```
-## Arty Board Constraints
-
-## Clock
-set_property -dict {PACKAGE_PIN E3  IOSTANDARD LVCMOS33} [get_ports {clock}];
-create_clock -add -name sys_clk_pin -period 10.00 \
-    -waveform {0 5} [get_ports {clock}];
-
-## Switches
-set_property -dict {PACKAGE_PIN A8  IOSTANDARD LVCMOS33} [get_ports {io_sw[0]}];
-set_property -dict {PACKAGE_PIN C11 IOSTANDARD LVCMOS33} [get_ports {io_sw[1]}];
-set_property -dict {PACKAGE_PIN C10 IOSTANDARD LVCMOS33} [get_ports {io_sw[2]}];
-set_property -dict {PACKAGE_PIN A10 IOSTANDARD LVCMOS33} [get_ports {io_sw[3]}];
-
-## LEDs
-set_property -dict {PACKAGE_PIN H5  IOSTANDARD LVCMOS33} [get_ports {io_led[0]}];
-set_property -dict {PACKAGE_PIN J5  IOSTANDARD LVCMOS33} [get_ports {io_led[1]}];
-set_property -dict {PACKAGE_PIN T9  IOSTANDARD LVCMOS33} [get_ports {io_led[2]}];
-set_property -dict {PACKAGE_PIN T10 IOSTANDARD LVCMOS33} [get_ports {io_led[3]}];
-
-## Buttons
-set_property -dict {PACKAGE_PIN D9  IOSTANDARD LVCMOS33} [get_ports {io_btn[0]}];
-set_property -dict {PACKAGE_PIN C9  IOSTANDARD LVCMOS33} [get_ports {io_btn[1]}];
-set_property -dict {PACKAGE_PIN B9  IOSTANDARD LVCMOS33} [get_ports {io_btn[2]}];
-set_property -dict {PACKAGE_PIN B8  IOSTANDARD LVCMOS33} [get_ports {io_btn[3]}];
-```
+Our constraints are in `synthesizer/constraints-*.xdc`
