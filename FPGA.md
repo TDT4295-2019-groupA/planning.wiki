@@ -45,10 +45,15 @@ https://timetoexplore.net/blog/arty-fpga-verilog-01
 
 Everything in this section happens in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo.
 
-tl;dr, just run:
+**tl;dr**, just run:
 
 ```sh
 make && make upload
+```
+
+or if you're impatient:
+```sh
+make fast=1 && make upload; mpv "http://pvv.ntnu.no/~pederbs/filer/TFH_MadameC_Sing.wav"
 ```
 
 Our settings are located in `synthesizer/config.sh`
@@ -83,6 +88,14 @@ First, edit `synthesizer/config.sh` to reflect your top module and FPGA board
 cd synthesizer
 ./synth_verilog.sh # creates TOP_MODULE.bit along with a lot of other crap
 ```
+
+to skip some RTL optimizations, run this instead:
+
+```sh
+cd synthesizer
+./synth_verilog.sh FAST
+```
+
 
 ## Flashing the bitfile to the FPGA
 
