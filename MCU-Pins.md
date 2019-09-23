@@ -3,7 +3,7 @@ Pins not on this list do not physically exist on the MCU.
 | Pin name | Functionality Name | Description |
 |---|---|---|
 | PA0 | Overcurrent | Shut off VBUS if I > 500mA |
-| PA1 |  | Unused |
+| PA1 | Soft-mute | Controls muting of the DAC. See DAC data sheet for how to operate this. |
 | PA2 |  | Unused |
 | PA3 |  | Unused |
 | PA4 |  | Unused |
