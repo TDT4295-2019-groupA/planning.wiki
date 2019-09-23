@@ -15,7 +15,7 @@ Prøv å finne følgende:
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
    - Parts related to FPGA:
-     - [Flash chip.](https://www.digikey.no/product-detail/en/micron-technology-inc/MT25QU128ABA1ESE-0SIT-TR/557-1774-2-ND/6595663) This one is only 128Mb, but there are units exactly like this one with higher density.
+     - [Flash chip.](https://www.digikey.no/product-detail/en/cypress-semiconductor-corp/S25FL127SABMFIZ03/S25FL127SABMFIZ03-ND/5779214) This one is only 128Mb, but there are units exactly like this one with higher density.
  - EFM32: (New! EFM32GG11B420F2048GQ64-B)
    - [Use this one.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B420F2048GQ64-B/336-5524-ND/9451534) Similar to the previous one, but has USB support.
    - [~This one looks nice.~](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
