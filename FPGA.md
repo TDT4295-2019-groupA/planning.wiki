@@ -120,6 +120,6 @@ cd synthesizer
 
 Constraints describe things like IO ports and the clock. A mapping if you may.
 
-The sane format to use here would be the .ucf (User Constrains File) file format, but Vivado is old and proprietary and therefore uses .xdc instead
+The sane format to use here would be the .ucf (User Constrains File) file format, but Vivado is <s>old</s> NEW and proprietary and therefore uses .xdc instead
 
 Our constraints are in `synthesizer/constraints-*.xdc`
