@@ -31,6 +31,8 @@ Prøv å finne følgende:
    - [This is horizontal and solderable.](https://www.digikey.no/product-detail/en/amphenol-icc-fci/87583-3010RPALF/609-4946-2-ND/4266975)
    - Stuff required to make USB-A work:
      - [ESD protection.](https://www.digikey.no/product-detail/en/diodes-incorporated/D1213A-04SO-7/D1213A-04SO-7DITR-ND/3340450)
+ - Micro-USB B:
+   - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/jae-electronics/DX4R005HJ5R2000/670-2674-2-ND/3903227)
 
 
 
