@@ -60,6 +60,14 @@ Our settings are located in `synthesizer/config.sh`
 
 `sbt`, `yosys`, `firrtl` and Vivado installed in `/opt/Xilinx` is required for this whole flow to work
 
+## graphs
+
+These are written to `graphs/`
+
+```sh
+make graphs -j4
+```
+
 ## tests
 
 ```sh
