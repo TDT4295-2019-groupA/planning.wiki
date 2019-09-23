@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/TDT4295-2019-groupA/FPGA/master/graphs/digrammer/toplevel.svg)
+![](https://raw.githubusercontent.com/TDT4295-2019-groupA/FPGA/master/graphs/diagrammer/TopModule_hierarchy.dot.svg)
 
 # Cisel3 resources:
 
