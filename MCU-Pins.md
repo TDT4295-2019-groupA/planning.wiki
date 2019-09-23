@@ -54,3 +54,4 @@ Pins not on this list do not physically exist on the MCU.
 | PF12 | USB_ID | "Used to detect the USB device type (A or B). Can be left unconnected if not in use" |
 
 ![USB pin description.](https://i.imgur.com/487ZRE1.png)
+From page 1454 of the EFM32GG11 reference manual.[Here it is. Don't print it out.](https://www.silabs.com/documents/public/reference-manuals/efm32gg11-rm.pdf)
