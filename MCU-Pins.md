@@ -52,3 +52,5 @@ Pins not on this list do not physically exist on the MCU.
 | PF10 | USB_DM | USB D- |
 | PF11 | USB_DP | USB D+ |
 | PF12 | USB_ID | "Used to detect the USB device type (A or B). Can be left unconnected if not in use" |
+
+![USB pin description.](https://i.imgur.com/487ZRE1.png)
