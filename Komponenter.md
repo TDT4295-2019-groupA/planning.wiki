@@ -15,7 +15,8 @@ Prøv å finne følgende:
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
    - Parts related to FPGA:
-     - [Flash chip.](https://www.digikey.no/product-detail/en/cypress-semiconductor-corp/S25FL127SABMFI103/428-4028-2-ND/4833739)
+     - [Flash chip.](https://www.digikey.no/product-detail/en/cypress-semiconductor-corp/S25FL127SABMFI103/428-4028-2-ND/4833739) Lecturer used it, so we use it too :)
+     - [Oscillator.](https://www.digikey.no/product-detail/en/sitime/SIT2024BM-S1-33E-16.000000E/1473-30164-2-ND/7221768) This one is 16MHz. I think that's reasonable, FPGA people can smack me over the head if it isn't. 
  - EFM32: (New! EFM32GG11B420F2048GQ64-B)
    - [Use this one.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B420F2048GQ64-B/336-5524-ND/9451534) Similar to the previous one, but has USB support.
    - [~This one looks nice.~](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
