@@ -4,47 +4,47 @@ Pins not on this list do not physically exist on the MCU.
 |---|---|---|
 | PA0 | Overcurrent | Shut off VBUS if I > 500mA |
 | PA1 | Soft-mute | Controls muting of the DAC. See DAC data sheet for how to operate this. |
-| PA2 |  | Unused |
-| PA3 |  | Unused |
-| PA4 |  | Unused |
-| PA5 |  | Unused |
-| PA12 |  | Unused |
-| PA13 |  | Unused |
-| PA14 |  | Unused |
-| PB3 |  | Unused |
-| PB4 |  | Unused |
-| PB5 |  | Unused |
-| PB6 |  | Unused |
-| PB7 |  | Unused |
-| PB8 |  | Unused |
-| PB11 |  | Unused |
+| PA2 |  | Button #0 |
+| PA3 |  | Button #1 |
+| PA4 |  | Button #2 |
+| PA5 |  | Button #3 |
+| PA12 |  | Button #12 |
+| PA13 |  | Button #13 |
+| PA14 |  | Button #14 |
+| PB3 |  | Button #4 |
+| PB4 |  | Button #5 |
+| PB5 |  | Button #6 |
+| PB6 |  | Button #7 |
+| PB7 |  | Button #10 |
+| PB8 |  | Button #11 |
+| PB11 |  | Button #15 |
 | PB13 | HFXTAL_P | Crystal |
 | PB14 | HFXTAL_N | Crystal |
-| PC4 | | Unused |
-| PC5 | | Unused |
-| PC6 | | Unused |
-| PC7 | | Unused |
+| PC4 | | Button #8 |
+| PC5 | | Button #9 |
+| PC6 | done | FPGA sets this when it's done flashing and is ready for communication |
+| PC7 | program_b | Set this pin high to reflash (ie reset) the FPGA |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
 | PD3 | US1_CS #1 | USART1, CS |
-| PD4 | done | FPGA sets this when it's done flashing and is ready for communication |
-| PD5 | program_b | Set this pin high to reflash (ie reset) the FPGA |
-| PD6 | | Unused |
-| PD7 | | Unused |
-| PD8 | | Unused |
-| PE4 | | Unused |
-| PE5 | | Unused |
-| PE6 | | Unused |
-| PE7 | | Unused |
-| PE8 | | Unused |
-| PE9 | | Unused |
-| PE10 | | Unused |
-| PE11 | | Unused |
-| PE12 | | Unused |
-| PE13 | | Unused |
-| PE14 | | Unused |
-| PE15 | | Unused |
+| PD4 | ADC0 / BUSADC0X / BUSADC0Y / APORT0YCH4 | ADC, potentiometer? |
+| PD5 | ADC0 / BUSADC0X / BUSADC0Y / APORT0XCH5 | ADC, potentiometer? |
+| PD6 | | LED #1 |
+| PD7 | | LED #2 |
+| PD8 | | LED #3? |
+| PE4 | TODO | Extra FPGA pins? |
+| PE5 | TODO | Extra FPGA pins? |
+| PE6 | TODO | Extra FPGA pins? |
+| PE7 | TODO | Extra FPGA pins? |
+| PE8 | | Header |
+| PE9 | | Header |
+| PE10 | | Header |
+| PE11 | | Header |
+| PE12 | | Header |
+| PE13 | | Header |
+| PE14 | | Header |
+| PE15 | | Header |
 | PF0 | DBG_SWCLKTCK / BOOT_TX | JTAG MCU_debug |
 | PF1 | DBG_SWDIOTMS | JTAG MCU_debug |
 | PF2 | ? | JTAG MCU_debug |
