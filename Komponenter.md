@@ -34,7 +34,7 @@ Prøv å finne følgende:
      - [ESD protection.](https://www.digikey.no/product-detail/en/diodes-incorporated/D1213A-04SO-7/D1213A-04SO-7DITR-ND/3340450)
  - Micro-USB B:
    - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/jae-electronics/DX4R005HJ5R2000/670-2674-2-ND/3903227)
-
+ - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
 
 
 ## MIDI
