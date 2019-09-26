@@ -10,8 +10,8 @@ I will only note down the ones in use. There's so many ... :(
 | IO_L7N_T0_D05_14 | SPI_MISO |
 | IO_L8P_T0_D06_14 | SPI_CLK |
 | IO_L8P_T0_D07_14 | SPI_CS |
-| IO_L9P_T1_DQS_14 | RED LED |
-| IO_L9N_T1_DQS_D13_14 | GREEN LED |
+| IO_L9P_T1_DQS_14 | RED LED - drive at 8mA |
+| IO_L9N_T1_DQS_D13_14 | GREEN LED - drive at 8mA |
 | IO_L10P_T1_D14_14 | MCU extra 1 (undefined bridge between the two) |
 | IO_L10N_T1_D15_14 | MCU extra 2 (undefined bridge between the two) |
 | IO_L11P_T1_SRCC_14 | MCU extra 3 (undefined bridge between the two) |
