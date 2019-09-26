@@ -39,6 +39,8 @@ Prøv å finne følgende:
 
 And the tiny, not-so-glamorous bits...
 
+NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. In other words, if anything is wrong with the schematic, it won't be caught here. If you want to add onto this list, I recommend using that list too, it's a lot less effort. TODO are the three kinds of polarized capacitors, the three missing resistors, and the five(!) ferrite beads.
+
 - [Push switch](https://www.digikey.no/product-detail/en/c-k/D6R90-F1-LFS/401-1978-ND/1466335) <- this is THT and 4 pins, dunno if that's a problem or not...
 - Coils: 
   - 2 of [1.5u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-1R5M/445-172353-1-ND/4917969) 
@@ -70,6 +72,7 @@ And the tiny, not-so-glamorous bits...
   - 1 of [100](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB101V/P100BCCT-ND/3069515)
   - 1 of [160](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB161V/P160BCCT-ND/3069600)
   - Currently lacking Ohms 1, 250, and 400.
+
 
 ## MIDI
 
