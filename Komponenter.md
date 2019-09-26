@@ -56,20 +56,20 @@ And the tiny, not-so-glamorous bits...
   - 2 of [2.2u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7S2A225K160AB/445-5207-1-ND/2116342)
   - 2 of [2.2n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216C0G2J222J115AA/445-2344-1-ND/789853)
 - Resistors:
- - [Filter](https://www.digikey.no/products/en/resistors/chip-resistor-surface-mount/52?k=&pkeyword=&sv=0&v=10&sf=1&FV=c0172%2C1f140000%2Cffe00034%2C400007&quantity=&ColumnSort=0&page=1&stock=1&pageSize=25), but didn't find anything lower than 47Ohm on this one.
- - 1 of [2.4k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB242V/P2.4KBCCT-ND/3069681)
- - 2 of [10k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB103V/P10KBCTR-ND/3070742)
- - 4 of [4.7k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB472V/P4.7KBCTR-ND/3071044)
- - 1 of [330](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB331V/P330BCCT-ND/3069744)
- - 1 of [30.1k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB3012V/P30.1KBCCT-ND/3069726)
- - 3 of [22.1k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB2212V/P22.1KBCCT-ND/3069662)
- - 2 of [100k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB104V/P100KBCCT-ND/3069522)
- - 1 of [6.81k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB6811V/P6.81KBCCT-ND/3069917)
- - 1 of [73.2k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB7322V/P73.2KBCCT-ND/3069937)
- - 2 of [470](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB471V/P470BCCT-ND/3069821)
- - 1 of [100](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB101V/P100BCCT-ND/3069515)
- - 1 of [160](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB161V/P160BCCT-ND/3069600)
- - Currently lacking Ohms 1, 250, and 400.
+  - [Filter](https://www.digikey.no/products/en/resistors/chip-resistor-surface-mount/52?k=&pkeyword=&sv=0&v=10&sf=1&FV=c0172%2C1f140000%2Cffe00034%2C400007&quantity=&ColumnSort=0&page=1&stock=1&pageSize=25), but didn't find anything lower than 47Ohm on this one.
+  - 1 of [2.4k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB242V/P2.4KBCCT-ND/3069681)
+  - 2 of [10k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB103V/P10KBCTR-ND/3070742)
+  - 4 of [4.7k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB472V/P4.7KBCTR-ND/3071044)
+  - 1 of [330](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB331V/P330BCCT-ND/3069744)
+  - 1 of [30.1k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB3012V/P30.1KBCCT-ND/3069726)
+  - 3 of [22.1k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB2212V/P22.1KBCCT-ND/3069662)
+  - 2 of [100k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB104V/P100KBCCT-ND/3069522)
+  - 1 of [6.81k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB6811V/P6.81KBCCT-ND/3069917)
+  - 1 of [73.2k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB7322V/P73.2KBCCT-ND/3069937)
+  - 2 of [470](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB471V/P470BCCT-ND/3069821)
+  - 1 of [100](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB101V/P100BCCT-ND/3069515)
+  - 1 of [160](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB161V/P160BCCT-ND/3069600)
+  - Currently lacking Ohms 1, 250, and 400.
 
 ## MIDI
 
