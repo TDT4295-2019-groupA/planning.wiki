@@ -30,8 +30,8 @@ Pins not on this list do not physically exist on the MCU.
 | PD3 | US1_CS #1 | USART1, CS |
 | PD4 | ADC0 / BUSADC0X / BUSADC0Y / APORT0YCH4 | ADC, potentiometer? |
 | PD5 | ADC0 / BUSADC0X / BUSADC0Y / APORT0XCH5 | ADC, potentiometer? |
-| PD6 | | LED #1 |
-| PD7 | | LED #2 |
+| PD6 | | LED #1 - use high drive strength! |
+| PD7 | | LED #2 - use high drive strength! |
 | PD8 | | LED #3? |
 | PE4 | TODO | Extra FPGA pins? |
 | PE5 | TODO | Extra FPGA pins? |
