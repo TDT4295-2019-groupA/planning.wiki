@@ -37,6 +37,24 @@ Prøv å finne følgende:
  - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
  - [Crystal???](https://www.digikey.no/product-detail/en/abracon-llc/ABLS-48.000MHZ-B2-T/535-9083-1-ND/675600) It's big but at least it can be hand soldered right?
 
+And the tiny, not-so-glamorous bits...
+
+- Coils: 
+  - 2 of [1.5u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-1R5M/445-172353-1-ND/4917969) 
+  - 1 of [2.2u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-2R2M/445-172354-1-ND/4917970) 
+  - that's what the professor used anyway. Free work :100: 
+- Unpolarized capacitors - I'm choosing TDK as producer since they made the coils too, no brainpowers used here. [Filter](https://www.digikey.no/products/en/capacitors/ceramic-capacitors/60?k=capacitor&k=&pkeyword=capacitor&sv=0&sf=1&FV=400007%2C1f140000%2Cffe0003c%2Cfffc01bd%2C11401c5&quantity=1&ColumnSort=0&page=1&stock=1&pageSize=25) I used. Here's the shopping list:
+  - 5 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB1A107M160AC/445-11682-1-ND/3953348)
+  - 7+12 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2E104K160AA/445-2287-1-ND/789796)
+  - 3 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/CGA5L3X7R1H105K160AB/445-5702-1-ND/2443742)
+  - 9 of [10u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C106K160AA/445-4052-1-ND/1965698)
+  - 2 of [47u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X6S1A476M160AC/445-6010-1-ND/2444051)
+  - 12 of [4.7u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R1E475K160AC/445-1606-1-ND/634401)
+  - 21 of [0.47u/470n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2A474K160AA/445-2284-1-ND/789793)
+  - 6 of [22u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C226M160AB/445-6001-1-ND/2444042)
+  - 1 of [3.3n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216C0G2E332J085AA/445-2332-1-ND/789841)
+  - 2 of [2.2u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7S2A225K160AB/445-5207-1-ND/2116342)
+  - 2 of [2.2n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216C0G2J222J115AA/445-2344-1-ND/789853)
 
 ## MIDI
 
