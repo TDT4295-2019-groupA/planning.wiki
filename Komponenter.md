@@ -47,7 +47,6 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 1 of [2.2u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-2R2M/445-172354-1-ND/4917970) 
   - that's what the professor used anyway. Free work :100: 
 - Polarized
-  - We're missing 1 100u, 6 10u, 1 330u.
   - 1 of [100u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1AA101WR/PCE3867CT-ND/766243)
   - 6 of [10u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1CA100SR/PCE3878CT-ND/766254)
   - 1 of [330u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1AA331P/PCE3874CT-ND/766250)
