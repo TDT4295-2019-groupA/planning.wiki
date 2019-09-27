@@ -78,6 +78,7 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 1 of [100](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB101V/P100BCCT-ND/3069515)
   - 1 of [160](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB161V/P160BCCT-ND/3069600)
   - Currently lacking Ohms 1, 250, and 400. [Potential 1Ohm](https://www.digikey.no/product-detail/en/vishay-bc-components/AC03000001008JAC00/PPC3W1.0CT-ND/596607)...
+- [Ferrite bead](https://www.digikey.no/product-detail/en/wurth-electronics-inc/74279215/732-1629-1-ND/1639573)
 
 
 ## MIDI
