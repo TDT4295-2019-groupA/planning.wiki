@@ -46,10 +46,16 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 2 of [1.5u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-1R5M/445-172353-1-ND/4917969) 
   - 1 of [2.2u](https://www.digikey.com/product-detail/en/tdk-corporation/SPM3015T-2R2M/445-172354-1-ND/4917970) 
   - that's what the professor used anyway. Free work :100: 
+- Polarized
+  - We're missing 1 100u, 6 10u, 1 330u.
+  - 1 of [100u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1AA101WR/PCE3867CT-ND/766243)
+  - 6 of [10u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1CA100SR/PCE3878CT-ND/766254)
+  - 1 of [330u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1AA331P/PCE3874CT-ND/766250)
 - Unpolarized capacitors - I'm choosing TDK as producer since they made the coils too, no brainpowers used here. [Filter](https://www.digikey.no/products/en/capacitors/ceramic-capacitors/60?k=capacitor&k=&pkeyword=capacitor&sv=0&sf=1&FV=400007%2C1f140000%2Cffe0003c%2Cfffc01bd%2C11401c5&quantity=1&ColumnSort=0&page=1&stock=1&pageSize=25) I used. Here's the shopping list:
   - 7+12 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2E104K160AA/445-2287-1-ND/789796)
+  - 4 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB0J107M160AB/445-11676-1-ND/3953342)
   - 3 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/CGA5L3X7R1H105K160AB/445-5702-1-ND/2443742)
-  - 9 of [10u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C106K160AA/445-4052-1-ND/1965698)
+  - 3 of [10u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C106K160AA/445-4052-1-ND/1965698)
   - 2 of [47u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X6S1A476M160AC/445-6010-1-ND/2444051)
   - 12 of [4.7u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R1E475K160AC/445-1606-1-ND/634401)
   - 21 of [0.47u/470n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2A474K160AA/445-2284-1-ND/789793)
