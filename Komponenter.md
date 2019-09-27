@@ -39,7 +39,7 @@ Prøv å finne følgende:
 
 And the tiny, not-so-glamorous bits...
 
-NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. In other words, if anything is wrong with the schematic, it won't be caught here. If you want to add onto this list, I recommend using that list too, it's a lot less effort. TODO are the three kinds of polarized capacitors, the three missing resistors, and the five(!) ferrite beads.
+NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. In other words, if anything is wrong with the schematic, it won't be caught here. If you want to add onto this list, I recommend using that list too, it's a lot less effort. TODO: replace the three kinds of polarized capacitors, the three missing resistors, ~and the five(!) ferrite beads~.
 
 - [Push switch](https://www.digikey.no/product-detail/en/c-k/D6R90-F1-LFS/401-1978-ND/1466335) <- this is THT and 4 pins, dunno if that's a problem or not...
 - Coils: 
