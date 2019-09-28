@@ -36,6 +36,7 @@ Prøv å finne følgende:
    - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/jae-electronics/DX4R005HJ5R2000/670-2674-2-ND/3903227)
  - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
  - [Crystal???](https://www.digikey.no/product-detail/en/abracon-llc/ABLS-48.000MHZ-B2-T/535-9083-1-ND/675600) It's big but at least it can be hand soldered right?
+- [10-pin Header](https://www.digikey.no/product-detail/en/amphenol-icc-fci/67997-410HLF/609-3243-ND/1878475)
 
 And the tiny, not-so-glamorous bits...
 
@@ -79,7 +80,6 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - Currently lacking Ohms 1, 250, and 400. [Potential 1Ohm](https://www.digikey.no/product-detail/en/vishay-bc-components/AC03000001008JAC00/PPC3W1.0CT-ND/596607)...
 - [Ferrite bead](https://www.digikey.no/product-detail/en/wurth-electronics-inc/74279215/732-1629-1-ND/1639573)
 - [Rotary potentiometer](https://www.digikey.no/product-detail/en/bourns-inc/PRS11S-N20F-503B1/PRS11S-N20F-503B1-ND/2638978)
-- [10-pin Header](https://www.digikey.no/product-detail/en/amphenol-icc-fci/67997-410HLF/609-3243-ND/1878475)
 
 ## MIDI
 
