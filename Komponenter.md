@@ -52,17 +52,17 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 6 of [10u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1CA100SR/PCE3878CT-ND/766254)
   - 1 of [330u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/EEE-1AA331P/PCE3874CT-ND/766250)
 - Unpolarized capacitors - I'm choosing TDK as producer since they made the coils too, no brainpowers used here. [Filter](https://www.digikey.no/products/en/capacitors/ceramic-capacitors/60?k=capacitor&k=&pkeyword=capacitor&sv=0&sf=1&FV=400007%2C1f140000%2Cffe0003c%2Cfffc01bd%2C11401c5&quantity=1&ColumnSort=0&page=1&stock=1&pageSize=25) I used. Here's the shopping list:
-  - 7+12 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2E104K160AA/445-2287-1-ND/789796)
+  - 7+12 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X7R2A104K125AA/445-1418-1-ND/569084)
   - 4 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB0J107M160AB/445-11676-1-ND/3953342)
-  - 3 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/CGA5L3X7R1H105K160AB/445-5702-1-ND/2443742)
+  - 3 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X8R1C105K125AB/445-8829-1-ND/3248214)
   - 3 of [10u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C106K160AA/445-4052-1-ND/1965698)
   - 2 of [47u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X6S1A476M160AC/445-6010-1-ND/2444051)
   - 12 of [4.7u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R1E475K160AC/445-1606-1-ND/634401)
-  - 21 of [0.47u/470n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7R2A474K160AA/445-2284-1-ND/789793)
+  - 21 of [0.47u/470n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X7S2A474K125AE/445-8888-1-ND/3283742)
   - 6 of [22u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C226M160AB/445-6001-1-ND/2444042)
-  - 1 of [3.3n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216C0G2E332J085AA/445-2332-1-ND/789841)
+  - 1 of [3.3n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012C0G1H332J060AA/445-7509-1-ND/2733581)
   - 2 of [2.2u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X7S2A225K160AB/445-5207-1-ND/2116342)
-  - 2 of [2.2n](https://www.digikey.no/product-detail/en/tdk-corporation/C3216C0G2J222J115AA/445-2344-1-ND/789853)
+  - 2 of [2.2n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012C0G1H222J060AA/445-7507-1-ND/2733579)
 - Resistors:
   - [Filter](https://www.digikey.no/products/en/resistors/chip-resistor-surface-mount/52?k=&pkeyword=&sv=0&v=10&sf=1&FV=c0172%2C1f140000%2Cffe00034%2C400007&quantity=&ColumnSort=0&page=1&stock=1&pageSize=25), but didn't find anything lower than 47Ohm on this one.
   - 1 of [2.4k](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERA-8AEB242V/P2.4KBCCT-ND/3069681)
