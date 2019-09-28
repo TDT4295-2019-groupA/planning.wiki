@@ -29,11 +29,11 @@ Prøv å finne følgende:
  - Minijack:
    - [This works and has a builtin footprint in KiCAD.](https://www.digikey.no/product-detail/en/cui-inc/SJ-3523-SMT-TR/CP-3523SJTR-ND/281297)
  - USB-A:
-   - [This is horizontal and solderable.](https://www.digikey.no/product-detail/en/amphenol-icc-fci/87583-3010RPALF/609-4946-2-ND/4266975)
+   - [This is horizontal and solderable.](https://www.digikey.no/product-detail/en/te-connectivity-amp-connectors/1932638-3/A117902CT-ND/4729915)
    - Stuff required to make USB-A work:
      - [ESD protection.](https://www.digikey.no/product-detail/en/diodes-incorporated/D1213A-04SO-7/D1213A-04SO-7DITR-ND/3340450)
  - Micro-USB B:
-   - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/jae-electronics/DX4R005HJ5R2000/670-2674-2-ND/3903227)
+   - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/gct/USB3076-30-A/2073-USB3076-30-ACT-ND/9859706)
  - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
  - [Crystal???](https://www.digikey.no/product-detail/en/abracon-llc/ABLS-48.000MHZ-B2-T/535-9083-1-ND/675600) It's big but at least it can be hand soldered right?
 - [10-pin Header](https://www.digikey.no/product-detail/en/amphenol-icc-fci/67997-410HLF/609-3243-ND/1878475)
