@@ -37,6 +37,7 @@ Prøv å finne følgende:
  - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
  - [Crystal???](https://www.digikey.no/product-detail/en/abracon-llc/ABLS-48.000MHZ-B2-T/535-9083-1-ND/675600) It's big but at least it can be hand soldered right?
 - [10-pin Header](https://www.digikey.no/product-detail/en/amphenol-icc-fci/67997-410HLF/609-3243-ND/1878475)
+- [14-pin Header](https://www.digikey.no/product-detail/en/amphenol-icc-fci/67996-114HLF/609-3491-ND/1657807)
 
 And the tiny, not-so-glamorous bits...
 
