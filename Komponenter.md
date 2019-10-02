@@ -31,7 +31,7 @@ Prøv å finne følgende:
  - USB-A:
    - [This is horizontal and solderable.](https://www.digikey.no/product-detail/en/te-connectivity-amp-connectors/1932638-3/A117902CT-ND/4729915)
    - Stuff required to make USB-A work:
-     - [ESD protection.](https://www.digikey.no/product-detail/en/diodes-incorporated/D1213A-04SO-7/D1213A-04SO-7DITR-ND/3340450)
+     - [ESD protection.](https://www.digikey.no/product-detail/en/texas-instruments/TPD3S014TDBVRQ1/296-44163-1-ND/6023575)
  - Micro-USB B:
    - [I dunno this looks fine to me.](https://www.digikey.no/product-detail/en/gct/USB3076-30-A/2073-USB3076-30-ACT-ND/9859706)
  - LEDs, [greens](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL7IG60D/1516-1350-ND/9354274) and [reds](https://www.digikey.no/product-detail/en/qt-brightek-qtb/QBL8R60D/1516-1359-ND/9354283)!
@@ -55,7 +55,8 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 1 of [330u](https://www.digikey.no/product-detail/en/nichicon/UVY1C331MED1TD/493-12897-1-ND/4328514)
 - Unpolarized capacitors - I'm choosing TDK as producer since they made the coils too, no brainpowers used here. [Filter](https://www.digikey.no/products/en/capacitors/ceramic-capacitors/60?k=capacitor&k=&pkeyword=capacitor&sv=0&sf=1&FV=400007%2C1f140000%2Cffe0003c%2Cfffc01bd%2C11401c5&quantity=1&ColumnSort=0&page=1&stock=1&pageSize=25) I used. Here's the shopping list:
   - 18 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X7R2A104K125AA/445-1418-1-ND/569084)
-  - 4 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB0J107M160AB/445-11676-1-ND/3953342)
+  - 3 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB0J107M160AB/445-11676-1-ND/3953342)
+  - 1 if [150u](https://www.digikey.no/product-detail/en/murata-electronics/GRM31CR60J157ME11L/490-13969-1-ND/6155799)
   - 2 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X8R1C105K125AB/445-8829-1-ND/3248214)
   - 3 of [10u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X5R1C106K160AA/445-4052-1-ND/1965698)
   - 2 of [47u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216X6S1A476M160AC/445-6010-1-ND/2444051)
