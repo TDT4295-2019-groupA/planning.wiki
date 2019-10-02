@@ -83,6 +83,7 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 1 of [1](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERJ-8RQF1R0V/P1.0RCT-ND/250335)
   - 1 of [250](https://www.digikey.no/product-detail/en/stackpole-electronics-inc/RNCF1206TKY250R/RNCF1206TKY250RCT-ND/4928406)
   - 1 of [400](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERJ-8ENF4020V/P402FCT-ND/89472)
+  - 2 of [33](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ERJ-8GEYJ330V/P33ECT-ND/203315)
   - Okay, yes, the 400 one is actually 402. It's still within the bounds of what the LED can handle, so we should be good. Unless my math is off. :(
 - [Ferrite bead](https://www.digikey.no/product-detail/en/wurth-electronics-inc/74279215/732-1629-1-ND/1639573)
 - [Rotary potentiometer](https://www.digikey.no/product-detail/en/bourns-inc/PRS11S-N20F-503B1/PRS11S-N20F-503B1-ND/2638978)
