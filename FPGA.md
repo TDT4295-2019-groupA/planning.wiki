@@ -6,19 +6,20 @@
  - [ucb-bar chisel3 wiki](https://github.com/ucb-bar/chisel3-wiki)
  - [chisel3 cheatsheet](https://pvv.ntnu.no/~pederbs/dmpro/chisel-cheatsheet3.pdf)
 
-## links:
+# how to get Vivado working:
 
-https://opencores.org/projects/i2s_interface
+Ask for the download link on slack, just trust me.
 
-https://www.xilinx.com/products/intellectual-property/audio-i2s.html
+if on linux, run:
 
-# how to get Vivado running:
+```sh
+sudo mkdir -p /opt/Xilinx
+sudo chmod a+rw /opt/Xilinx
+```
 
-Ask for the download link on slack, trust me.
+Run the installer file `xsetup` from the download. On Linux I recommend installing to `/opt/Xilinx`
 
-Run the installer. On Linux I recommend installing to `/opt/Xilinx`
-
-to install the USB drivers, (this is not needed on windows), just make sure after finishing the install you run:
+to install the USB drivers, (not needed on windows), just make sure after finishing the install you run:
 ```sh
 /opt/Xilinx/Vivado/2019.1/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_digilent.sh
 ```
@@ -27,11 +28,11 @@ The Arch guys knows their stuff if something isn't working:
 https://wiki.archlinux.org/index.php/Xilinx_Vivado
 
 our Vivado workdirectory is the folder `vivado` in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo
-
+There should be a project called `tut01` there.
 
 ## Visual Vivado install tutorial
 
-Yes, all the options scare me aswell
+Yes, all the options scare me as well. Just make sure you have parts needed for Artix 7.
 
 https://reference.digilentinc.com/learn/software/tutorials/vivado-install-guide/start
 
@@ -39,9 +40,12 @@ https://reference.digilentinc.com/learn/software/tutorials/vivado-install-guide/
 
 https://timetoexplore.net/blog/arty-fpga-verilog-01
 
+*(The gui is shit, just do as the section below says)*
 
 
 # Running shit, the hacker way
+
+*(sadly linux only)*
 
 Everything in this section happens in the [FPGA](https://github.com/TDT4295-2019-groupA/FPGA) repo.
 
@@ -53,10 +57,10 @@ make && make upload
 
 or if you're impatient:
 ```sh
-make fast=1 && make upload; mpv "http://pvv.ntnu.no/~pederbs/filer/TFH_MadameC_Sing.wav"
+make FAST=1 && make upload; mpv "http://pvv.ntnu.no/~pederbs/filer/TFH_MadameC_Sing.wav"
 ```
 
-Our settings are located in `synthesizer/config.sh`
+Our settings are located at the top of the `Makefile`
 
 `sbt`, `yosys`, `firrtl` and Vivado installed in `/opt/Xilinx` is required for this whole flow to work
 
@@ -77,7 +81,7 @@ sbt test
 ## dump the FIRRTL HDL description
 
 ```sh
-sbt run
+sbt "run TopModule TopModule.fir"
 ```
 
 ## Compile FIRRTL to Verilog HDL
@@ -90,31 +94,26 @@ firrtl -i myfile.fir -o myfile.v
 
 ## Synth Verilog into a FPGA bitfile
 
-First, edit `synthesizer/config.sh` to reflect your top module and FPGA board
+Make the netlist:
 
 ```sh
-cd synthesizer
-./synth_verilog.sh # creates TOP_MODULE.bit along with a lot of other crap
+./scripts/synth_netlist.sh TopModule my_netlist.edif <list of verilog files>
 ```
 
-to skip some RTL optimizations, run this instead:
+Make the bitfile for arty 7:
 
 ```sh
-cd synthesizer
-./synth_verilog.sh FAST
+./scripts/synth_bitfile.sh TopModule xc7a35ticsg324-1L constraints-xc7a35ticsg324-1L.xdc my_netlist.edif my_bitfile.bit 
 ```
+
+to skip some RTL optimizations, run the above commands with the parameter `FAST` prepended
 
 
 ## Flashing the bitfile to the FPGA
 
-First, edit `synthesizer/config.sh` to reflect your top module and FPGA board
-
 ```sh
-cd synthesizer
-./upload_bitfile.sh
+./scripts/upload_bitfile.sh my_bitfile.bit
 ```
-
-
 
 # Constraints
 
