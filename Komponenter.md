@@ -54,7 +54,7 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
   - 6 of [10u](https://www.digikey.no/product-detail/en/panasonic-electronic-components/ECE-A1CKS100I/P19580CT-ND/6109478)
   - 1 of [330u](https://www.digikey.no/product-detail/en/nichicon/UVY1C331MED1TD/493-12897-1-ND/4328514)
 - Unpolarized capacitors - I'm choosing TDK as producer since they made the coils too, no brainpowers used here. [Filter](https://www.digikey.no/products/en/capacitors/ceramic-capacitors/60?k=capacitor&k=&pkeyword=capacitor&sv=0&sf=1&FV=400007%2C1f140000%2Cffe0003c%2Cfffc01bd%2C11401c5&quantity=1&ColumnSort=0&page=1&stock=1&pageSize=25) I used. Here's the shopping list:
-  - 18 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X7R2A104K125AA/445-1418-1-ND/569084)
+  - 19 of [0.1u/100n](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X7R2A104K125AA/445-1418-1-ND/569084)
   - 3 of [100u](https://www.digikey.no/product-detail/en/tdk-corporation/C3216JB0J107M160AB/445-11676-1-ND/3953342)
   - 1 if [150u](https://www.digikey.no/product-detail/en/murata-electronics/GRM31CR60J157ME11L/490-13969-1-ND/6155799)
   - 2 of [1u](https://www.digikey.no/product-detail/en/tdk-corporation/C2012X8R1C105K125AB/445-8829-1-ND/3248214)
