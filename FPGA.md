@@ -21,7 +21,7 @@ Run the installer file `xsetup` from the download. On Linux I recommend installi
 
 to install the USB drivers, (not needed on windows), just make sure after finishing the install you run:
 ```sh
-/opt/Xilinx/Vivado/2019.1/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_digilent.sh
+cd /opt/Xilinx/Vivado/2019.1/data/xicom/cable_drivers/lin64/install_script/install_drivers && sudo ./install_drivers
 ```
 
 The Arch guys knows their stuff if something isn't working:
