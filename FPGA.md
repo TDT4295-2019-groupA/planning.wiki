@@ -64,6 +64,12 @@ Our settings are located at the top of the `Makefile`
 
 `sbt`, `yosys`, `firrtl` and Vivado installed in `/opt/Xilinx` is required for this whole flow to work
 
+If, for whatever reason, you get an error message saying you're missing libtinfo.so.6 or some other library, you might want to do something like this:
+
+```sh
+sudo ln -s /usr/lib/libtinfo.so.6 /usr/lib/libtinfo.so.5
+```
+
 ## graphs
 
 These are written to `graphs/`
