@@ -35,7 +35,7 @@ Pins not on this list do not physically exist on the MCU.
 | PD8 | | LED #3? |
 | PE4 | TODO | Extra FPGA pins? |
 | PE5 | TODO | Extra FPGA pins? |
-| PE6 | TODO | Extra FPGA pins? |
+| PE6 |  | Accidentally connected to PE5, so... useless... |
 | PE7 | TODO | Extra FPGA pins? |
 | PE8 | | Header |
 | PE9 | | Header |
