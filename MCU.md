@@ -9,4 +9,4 @@ Mikrokontroller quickstart:
 
 - Her er [reference manual](https://www.silabs.com/documents/public/reference-manuals/efm32gg11-rm.pdf), den forteller deg hvor alle registerene er og hva de gjør, samt hvordan man jobber med de forskjellige funksjonene på MCUen.
 - [Programming Internal Flash Over the Serial Wire Debug Interface](https://www.silabs.com/documents/public/application-notes/an0062.pdf), vil antageligvis komme til nytte når PCB-en er ferdigloddet
-- [Standalone Programmer via the SWD Interface](https://www.silabs.com/documents/public/application-notes/AN1011-efm32-standalone-programmer.pdf), oppfølger til dokumentet over
+- [Standalone Programmer via the SWD Interface](https://www.silabs.com/documents/public/application-notes/AN1011-efm32-standalone-programmer.pdf), ikke altfor nyttig til det vi gjør, men kan inneholde litt info
