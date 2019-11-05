@@ -55,3 +55,14 @@ Pins not on this list do not physically exist on the MCU.
 
 ![USB pin description.](https://i.imgur.com/487ZRE1.png)
 From page 1454 of the EFM32GG11 reference manual.[Here it is. Don't print it out.](https://www.silabs.com/documents/public/reference-manuals/efm32gg11-rm.pdf)
+
+***
+# MCU_Debug
+|||
+|---|---|---|
+|3.3V|PE8|
+|PE9|PE10|
+|PE11|PE12|
+|PE13|PE14|
+|PE15|GND|
+|MCU_GPIO label|
