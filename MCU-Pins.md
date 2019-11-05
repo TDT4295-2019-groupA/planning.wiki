@@ -58,11 +58,11 @@ From page 1454 of the EFM32GG11 reference manual.[Here it is. Don't print it out
 
 ***
 # MCU_Debug
-||
+|||
 |---|---|
 |3.3V|PE8|
 |PE9|PE10|
 |PE11|PE12|
 |PE13|PE14|
 |PE15|GND|
-MCU_GPIO label
+|MCU_GPIO label|
