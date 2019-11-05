@@ -39,10 +39,10 @@ Pins not on this list do not physically exist on the MCU.
 | PE7 | TODO | Extra FPGA pins? |
 | PE8 | | Header |
 | PE9 | | Header |
-| PE10 | | Header |
-| PE11 | | Header |
-| PE12 | | Header |
-| PE13 | | Header |
+| PE10 | | Header (US0_TX #0, MOSI) |
+| PE11 | | Header (US0_RX #0, MISO) |
+| PE12 | | Header (US0_CLK #0) |
+| PE13 | | Header (US0_CS #0) |
 | PE14 | | Header |
 | PE15 | | Header |
 | PF0 | DBG_SWCLKTCK / BOOT_TX | JTAG MCU_debug |
