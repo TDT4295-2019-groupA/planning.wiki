@@ -22,8 +22,8 @@ Pins not on this list do not physically exist on the MCU.
 | PB14 | HFXTAL_N | Crystal |
 | PC4 | | Button #8 |
 | PC5 | | Button #9 |
-| PC6 | done | FPGA sets this when it's done flashing and is ready for communication |
-| PC7 | program_b | Set this pin high to reflash (ie reset) the FPGA |
+| PC6 | done | FPGA sets this to high when it's done flashing and is ready for communication |
+| PC7 | program_b | Set this pin high to reflash (ie reset) the FPGA. Don't use for normal reset. |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
@@ -33,7 +33,7 @@ Pins not on this list do not physically exist on the MCU.
 | PD6 | | LED #1 - use high drive strength! |
 | PD7 | | LED #2 - use high drive strength! |
 | PD8 | | LED #3? |
-| PE4 | TODO | Extra FPGA pins? |
+| PE4 | reset | Resets FPGA so it enters a defined state. |
 | PE5 | TODO | Extra FPGA pins? |
 | PE6 |  | Accidentally connected to PE5, so... useless... |
 | PE7 | TODO | Extra FPGA pins? |
