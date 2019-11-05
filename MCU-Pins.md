@@ -65,4 +65,5 @@ From page 1454 of the EFM32GG11 reference manual.[Here it is. Don't print it out
 |PE11|PE12|
 |PE13|PE14|
 |PE15|GND|
-|MCU_GPIO label|
+
+MCU_GPIO label
