@@ -4,24 +4,24 @@ Pins not on this list do not physically exist on the MCU.
 |---|---|---|
 | PA0 | Overcurrent (not in use!) | Shut off VBUS if I > 500mA |
 | PA1 | Soft-mute | Controls muting of the DAC. See DAC data sheet for how to operate this. |
-| PA2 |  | Button #0 |
-| PA3 |  | Button #1 |
-| PA4 |  | Button #2 |
-| PA5 |  | Button #3 |
-| PA12 |  | Button #12 |
-| PA13 |  | Button #13 |
-| PA14 |  | Button #14 |
-| PB3 |  | Button #4 |
-| PB4 |  | Button #5 |
-| PB5 |  | Button #6 |
-| PB6 |  | Button #7 |
-| PB7 |  | Button #10 |
-| PB8 |  | Button #11 |
-| PB11 |  | Button #15 |
+| PA2 | SW13 | Button #0 |
+| PA3 | SW1 | Button #1 |
+| PA4 | SW2 | Button #2 |
+| PA5 | SW3 | Button #3 |
+| PA12 | SW12 | Button #12 |
+| PA13 | SW15 | Button #13 |
+| PA14 | SW14 | Button #14 |
+| PB3 | SW4 | Button #4 |
+| PB4 | SW5 | Button #5 |
+| PB5 | SW6 | Button #6 |
+| PB6 | SW7 | Button #7 |
+| PB7 | SW10 | Button #10 |
+| PB8 | SW11 | Button #11 |
+| PB11 | SW16 | Button #15 |
 | PB13 | HFXTAL_P | Crystal |
 | PB14 | HFXTAL_N | Crystal |
-| PC4 | | Button #8 |
-| PC5 | | Button #9 |
+| PC4 | SW8 | Button #8 |
+| PC5 | SW9 | Button #9 |
 | PC6 | done | FPGA sets this to high when it's done flashing and is ready for communication |
 | PC7 | program_b | Set this pin LOW to reflash (ie reset) the FPGA. Don't use for normal reset. Its active low. Kill me. |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
