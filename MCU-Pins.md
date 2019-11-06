@@ -28,8 +28,8 @@ Pins not on this list do not physically exist on the MCU.
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
 | PD3 | US1_CS #1 | USART1, CS |
-| PD4 | ADC0 / BUSADC0X / BUSADC0Y / APORT0YCH4 | ADC, potentiometer? |
-| PD5 | ADC0 / BUSADC0X / BUSADC0Y / APORT0XCH5 | ADC, potentiometer? |
+| PD4 | ADC0 / BUSADC0X / BUSADC0Y / APORT0XCH4 / APORT0YCH4 | ADC, potentiometer? |
+| PD5 | ADC0 / BUSADC0X / BUSADC0Y / APORT0XCH5 / APORT0YCH5 | ADC, potentiometer? |
 | PD6 | | LED #1 - use high drive strength! |
 | PD7 | | LED #2 - use high drive strength! |
 | PD8 | | LED #3? |
