@@ -23,7 +23,7 @@ Pins not on this list do not physically exist on the MCU.
 | PC4 | | Button #8 |
 | PC5 | | Button #9 |
 | PC6 | done | FPGA sets this to high when it's done flashing and is ready for communication |
-| PC7 | program_b | Set this pin high to reflash (ie reset) the FPGA. Don't use for normal reset. |
+| PC7 | program_b | Set this pin LOW to reflash (ie reset) the FPGA. Don't use for normal reset. Its active low. Kill me. |
 | PD0 | US1_TX #1 | USART1, MOSI. Use USART1 for SPI MCU->FPGA |
 | PD1 | US1_RX #1 | USART1, MISO | 
 | PD2 | US1_CLK #1 | USART1, CLK |
