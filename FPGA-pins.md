@@ -16,3 +16,18 @@ I will only note down the ones in use. There's so many ... :(
 | T15 | IO_L10N_T1_D15_14 | MCU extra 2 (undefined bridge between the two) | mcu[1] |
 | N13 | IO_L11P_T1_SRCC_14 | Accidentally connected to extra 2, so, useless. :) |
 | P13 | IO_L11N_T1_SRCC_14 | MCU extra 4 (undefined bridge between the two) | mcu[2] |
+
+# How to connect to the damn thing on PCB
+Facing north (micro USB):
+
+| Desc | Left | Right | Desc |
+|---|:---:|:---:|---|
+| GND | O | O | VREF |
+| GND | O | O | TMS |
+| GND | O | O | TCK |
+| GND | O | O | TDO |
+| GND | O | O | TDI |
+| GND | O | O | Nope |
+| GND | O | O | Nope |
+
+Leave HALT/INIT/WP floating, it's a waste of space
