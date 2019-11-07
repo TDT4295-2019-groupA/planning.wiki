@@ -128,3 +128,29 @@ Constraints describe things like IO ports and the clock. A mapping if you may.
 The sane format to use here would be the .ucf (User Constrains File) file format, but Vivado is <s>old</s> NEW and proprietary and therefore uses .xdc instead
 
 Our constraints are in `synthesizer/constraints-*.xdc`
+
+Mapping constraints to chisel variables is easy. Take this program:
+```scala
+class TopBundle extends Bundle {
+  val gpio = Output(UInt(1.W))
+  val gpio2 = Output(UInt(1.W))
+}
+
+class Top() extends Module {
+  val io = IO(new TopBundle)
+  val reggie = RegNext(Bool(), true.B)
+  io.gpio := reggie
+  io.gpio2 := 1.U
+}
+```
+Here, the ports we have defined are io_gpio and io_gpio2. To map these outputs to pins P9 and R10, do this:
+```
+set_property -dict { PACKAGE_PIN P9   IOSTANDARD LVCMOS33 } [get_ports { io_gpio }]; 
+set_property -dict { PACKAGE_PIN R10   IOSTANDARD LVCMOS33 } [get_ports { io_gpio2 }]; 
+```
+You can just copy paste this and change variable names and pins. Let's say you instead have defined `val gpio = Output(UInt(2.W))`, you do this to map each bit to a pin:
+```
+set_property -dict { PACKAGE_PIN P9   IOSTANDARD LVCMOS33 } [get_ports { io_gpio[0] }]; 
+set_property -dict { PACKAGE_PIN R10   IOSTANDARD LVCMOS33 } [get_ports { io_gpio[1] }]; 
+```
+tadaaaa
