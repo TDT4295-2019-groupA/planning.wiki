@@ -6,8 +6,9 @@ For a quick summary of how to send PCM via I2S:
 f<sub>s</sub> = sampling frequency, t<sub>s</sub> = sample time = 1/f<sub>s</sub>
 
 There are four input ports to the DAC sheet designated for PCM audio source. Some of these ought to be wired to the FPGA, but I'm still figuring them out. They are as follows:
-- SCK (System clock): This one needs to be clocked according to our sampling rate, unless we use PLL. I want to use PLL so this one is wired to ground.
-- LRCK (Left right word clock): low = L-channel, high = R-channel. This one needs to be clocked at our sample rate, I think. Or twice our sample rate? Not sure.
+- SCK (System clock): This one needs to be clocked according to our sampling rate, unless we use PLL. I want to use it though. We're using 44.1kHz:
+![SCK table](https://i.imgur.com/AJlMek6.png)
+- LRCK (Left right word clock): low = L-channel, high = R-channel. This one needs to be clocked at our sample rate. See table.
 - BCK (Bit clock): Clocked for every bit we send in. Set it to 32f<sub>s</sub> if we only want to support 16-bit, and 64f<sub>s</sub> if we want to support either 16-bit or 32-bit.
 - DIN (Audio data): Standard PCM, MSB first.
 
