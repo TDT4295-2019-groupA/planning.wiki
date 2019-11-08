@@ -16,6 +16,7 @@ I will only note down the ones in use. There's so many ... :(
 | T15 | IO_L10N_T1_D15_14 | MCU extra 2 (undefined bridge between the two) | mcu[1] |
 | N13 | IO_L11P_T1_SRCC_14 | Accidentally connected to extra 2, so, useless. :) |
 | P13 | IO_L11N_T1_SRCC_14 | MCU extra 4 (undefined bridge between the two) | mcu[2] |
+| N11 | | clock input from oscillator | clock |
 
 # How to connect to the damn thing on PCB
 Facing north (micro USB):
