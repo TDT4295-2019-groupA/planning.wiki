@@ -57,7 +57,7 @@ Pins not on this list do not physically exist on the MCU.
 From page 1454 of the EFM32GG11 reference manual.[Here it is. Don't print it out.](https://www.silabs.com/documents/public/reference-manuals/efm32gg11-rm.pdf)
 
 ***
-# MCU_Debug
+# MCU_GPIO
 |||
 |---|---|
 |3.3V|PE8|
