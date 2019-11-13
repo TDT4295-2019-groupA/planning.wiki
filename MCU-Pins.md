@@ -41,7 +41,7 @@ Pins not on this list do not physically exist on the MCU.
 | PE9 | | Header |
 | PE10 | | Header (US0_TX #0, MOSI) |
 | PE11 | | Header (US0_RX #0, MISO) |
-| PE12 | | Header (US0_CLK #0) |
+| PE12 | US0_CLK #0 or CMU_CLK1 | Header (either USART0 clock, or clock output to drive FPGA) |
 | PE13 | | Header (US0_CS #0) |
 | PE14 | | Header |
 | PE15 | | Header |
