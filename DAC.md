@@ -22,6 +22,6 @@ If it receives a string of 0 data for 1024 LRCK cycles, it mutes itself. This ki
 
 ## Quick summary of values we expect
 Given 32 bit depth and 44.1kHz sampling freq, these are the values we expect on each clock:
-LRCK: 44.1kHz
-BCK: 2.822400MHz
-SCK: Either grounded at 0 -OR- either 5.6448MHz, 8.4672MHz, or 11.2896MHz. We can theoretically go higher, see chart above.
+- LRCK: 44.1kHz
+- BCK: 2.822400MHz
+- SCK: Either grounded at 0 -OR- either 5.6448MHz, 8.4672MHz, or 11.2896MHz. We can theoretically go higher, see chart above.
