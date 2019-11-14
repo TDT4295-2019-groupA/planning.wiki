@@ -15,7 +15,13 @@ There are four input ports to the DAC sheet designated for PCM audio source. Som
 All the options we have:
 - FMT (Format select): Low for I2S, high for Left-justified; more detail on these are in the DAC data sheet, but I've wired it to ground because I2S seemed like a reasonable choice.
 - FLT (Filter select): Low or high gives normal and low-latency interpolation filters respectively. I've currently wired it to ground, but we might want to change that.
-- XSMT (Soft mute): This one seems to slowly lower the audio emitted (I think?). If we don't need it we can just wire it to AVDD.
+- XSMT (Soft mute): This one seems to slowly lower the audio emitted (I think?). If we don't need it we can just wire it to AVDD. <-- THIS IS MY NEMESIS AND I AM SO SORRY.
 - DEMP (De-emphasis): [From my reading](https://electronics.stackexchange.com/questions/249441/why-does-an-audio-dac-possess-deemphasis-hardware), this is only used with 44.1kHz, and is meant exclusively for playback of certain CDs where a de-emphasis flag is set to allow for correct playback. Doesn't seem like we need it. Wired to ground.
 
-If it receives a string of 0 data for a good while, it mutes itself. I think (hope) this doesn't matter.
+If it receives a string of 0 data for 1024 LRCK cycles, it mutes itself. This kinda sucks tbh.
+
+## Quick summary of values we expect
+Given 32 bit depth and 44.1kHz sampling freq, these are the values we expect on each clock:
+LRCK: 44.1kHz
+BCK: 2.822400MHz
+SCK: Either grounded at 0 -OR- either 5.6448MHz, 8.4672MHz, or 11.2896MHz. We can theoretically go higher, see chart above.
