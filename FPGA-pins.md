@@ -18,6 +18,25 @@ I will only note down the ones in use. There's so many ... :(
 | P13 | IO_L11N_T1_SRCC_14 | MCU extra 4 (undefined bridge between the two) | mcu[2] |
 | N11 | | clock input from oscillator | clock |
 
+# Header
+||||||
+|-|-|-|-|-|
+| T13 | R10 | R11 | N9 | GND |
+| o | o | o | o | o |
+| o | o | o | o | o |
+| 3.3V | P8 | N6 | M6 | P9 | 
+
+| Pin name | Pin type | Functionality | Friendly name |
+|---|---|---|---|
+| P8 | IO_L20P_T3_A08_D24_14 |  |  |
+| N6 | IO_L19N_T3_A09_D25_VREF_14 |  |  |
+| M6 | IO_L19P_T3_A10_D26_14 |  |  |
+| P9 | IO_L18N_T2_A11_D27_14 |  |  |
+| T13 | IO_L16N_T2_A15_D31_14 | Clock | clock |
+| R10 | IO_L17P_T2_A14_D30_14 | | |
+| R11 | IO_L17N_T2_A13_D29_14 | | |
+| N9 | IO_L18P_T2_A12_D28_14 | | |
+
 # How to connect to the damn thing on PCB
 Facing north (micro USB):
 
