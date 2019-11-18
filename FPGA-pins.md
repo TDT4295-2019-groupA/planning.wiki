@@ -37,7 +37,7 @@ I will only note down the ones in use. There's so many ... :(
 | R11 | IO_L17N_T2_A13_D29_14 | | |
 | N9 | IO_L18P_T2_A12_D28_14 | | |
 
-# How to connect to the damn thing on PCB
+# How to connect to the thing on PCB
 Facing north (micro USB):
 
 | Desc | Left | Right | Desc |
