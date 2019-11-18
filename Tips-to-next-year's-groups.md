@@ -1,1 +1,4 @@
 - TODO: Add tips
+- Don't buy fancy components with lots of features. Buy simple components that do what you need.
+  - And even though it hurts, spend time selecting core components like chips etc. Don't pick the first thing that looks good. I know it's effort.
+- For core components, get something akin to development boards. You'll already get these for the microcontroller and FPGA, which is nice. But if your project requires for example a DAC, look at getting a 
