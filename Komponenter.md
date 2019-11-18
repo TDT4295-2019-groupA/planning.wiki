@@ -1,27 +1,29 @@
-# Komponenter
+# Components
 
-Vår supplier:
+Our supplier:
 https://www.digikey.no
 
-Prøv å finne følgende:
-
- - DAC
-   - [This one](https://www.digikey.no/product-detail/en/texas-instruments/PCM5100APWR/296-36705-2-ND/3902405) or [this one](https://www.digikey.no/product-detail/en/cirrus-logic-inc/CS4344-DZZ/598-1634-ND/2024877)? The former has two channels and high sampling rate but only speaks I2C, the latter has lower sampling rate and only one channel but speaks SPI. We'll probably run with the former, since it's easy enough to dial back sampling rate and make the FPGA output I2C.
-   - [This one](https://www.digikey.no/product-detail/en/texas-instruments/PCM5102APWR/296-36707-2-ND/3727211), the PCM5102, is marginally better, so we'll use that.
-   - The schematic for the PCM510x is already in KiCad!
+ - DAC on board
+   - [This one](https://www.digikey.no/product-detail/en/texas-instruments/PCM5102APWR/296-36707-2-ND/3727211) 
+   - Two channels and high sampling rate but only speaks I2C.
+   - The schematic for the PCM510x is in KiCad!
    - [Data sheet for PCM510x.](https://www.ti.com/lit/ds/symlink/pcm5100a.pdf)
+ - DAC extern
+   - TODO: add this
  - FPGA: (Currently XC7A100T-1FTG256C)
-   - [Maybe this?](https://www.digikey.no/product-detail/en/xilinx-inc/XC7A100T-1FTG256C/122-1882-ND/3925807) It's pretty expensive though, but definitely in the upper range. [Here's the filter I used on Digikey.](https://www.digikey.no/products/en/integrated-circuits-ics/embedded-fpgas-field-programmable-gate-array/696?FV=ffec87b9%2Cfffc007a%2C402ec0%2C1f140000%2Cffe002b8&quantity=0&ColumnSort=0&page=1&stock=1&k=FPGA&pageSize=25&pkeyword=FPGA) The sheets below cover the entire range of Artix-7 anyway.
+   - [This one](https://www.digikey.no/product-detail/en/xilinx-inc/XC7A100T-1FTG256C/122-1882-ND/3925807) It's pretty expensive though, but definitely in the upper range. 
+   - The sheets below cover the entire range of Artix-7.
    - [Series overview.](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf) Not incredibly useful, it's mostly just a list of features. It will probably be used sparingly.
    - [Data sheet.](https://www.xilinx.com/support/documentation/data_sheets/ds181_Artix_7_Data_Sheet.pdf) More useful.
    - Parts related to FPGA:
      - [Flash chip.](https://www.digikey.no/product-detail/en/cypress-semiconductor-corp/S25FL127SABMFI103/428-4028-2-ND/4833739) Lecturer used it, so we use it too :)
      - [Oscillator.](https://www.digikey.no/product-detail/en/abracon-llc/ASEM1-16.000MHZ-LC-T/535-9760-2-ND/1873206) This one is 16MHz. I think that's reasonable, FPGA people can smack me over the head if it isn't. 
  - EFM32: (New! EFM32GG11B420F2048GQ64-B)
-   - [Use this one.](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B420F2048GQ64-B/336-5524-ND/9451534) Similar to the previous one, but has USB support.
-   - [~This one looks nice.~](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B120F2048GQ64-A/336-4499-ND/8546604) 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
+   - [This one](https://www.digikey.no/product-detail/en/silicon-labs/EFM32GG11B420F2048GQ64-B/336-5524-ND/9451534)
+   - Has USB support.
+   - 53 GPIO, 2 UART and 6 USART that double as SPI, TQFP64 packaging, 72MHz. It can survive up to 85 degrees Celsius, so the impending apocalypse is no matter.
    - [Manufacturer page for the above](https://www.silabs.com/products/mcu/32-bit/efm32-giant-gecko-s1/device.efm32gg11b120f2048gq64).
-   - [Corresponding starter kit.](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-giant-gecko-gg11-starter-kit) ~We probably only need one or two.~ Starter kits are provided by the lecturer.
+   - Starter kits are provided by the lecturer.
    - [Application note.](https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf) PCB team will have to follow it religiously.
    - [Data sheet.](https://www.silabs.com/documents/public/data-sheets/efm32gg11-datasheet.pdf) p162 for pinout
  - PSU:
@@ -92,9 +94,7 @@ NOTE: I just used the bill of materials located in `PCB/Synthesizer_Bill.html`. 
 
 ### Midi Connector
 
-Fant ingen på digikey...
-
-https://www.sparkfun.com/products/9536
+Not needed
 
 ### MIDI keyboard
 
@@ -106,7 +106,4 @@ https://www.sparkfun.com/products/9536
 
 ### USB til MIDI kabel
 
-Nice to have
-
- - https://www.123elektronikk.no/din-kabel/usb-midi-kabel-2-m.asp
- - https://www.finn.no/bap/forsale/ad.html?finnkode=157441387
+Not needed
