@@ -1,4 +1,7 @@
 - TODO: Add tips
 - Don't buy fancy components with lots of features. Buy simple components that do what you need.
-  - And even though it hurts, spend time selecting core components like chips etc. Don't pick the first thing that looks good. I know it's effort.
-- For core components, get something akin to development boards. You'll already get these for the microcontroller and FPGA, which is nice. But if your project requires for example a DAC, look at getting a 
+  - And even though it hurts, spend time selecting core components like chips etc. Don't pick the first thing that looks ok. I know it's effort.
+  - The FPGAs are all pretty similar, so just pick a balance between size and price. Ours was around the Artix-7, XC7A100TFTG256-1, around 900NOK/ea.
+  - The microcontrollers all have different features, so you have to pick based on what you need. For example, if you need USB, pick one with USB capability. It will make your lives a lot easier, only God can save you if you try to bitbang USB.
+  - Even though they ARE possible to handsolder, avoid QFN packages. :pensive:
+- For core components, get breakout boards. If your project requires for example a DAC, look at getting an already-manufactured breakout board of it that you can test independently of your PCB. 
