@@ -1,5 +1,3 @@
-# Assignment
-
 *(Copied from PDF)*
 
 ## Introduction
