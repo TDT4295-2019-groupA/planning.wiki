@@ -1,30 +1,29 @@
 # Group A
-
-## Assignment
-[Assignment](https://github.com/TDT4295-2019-groupA/planning/wiki/Assignment)
+ - [Assignment](https://github.com/TDT4295-2019-groupA/planning/wiki/Assignment)
+ - [Tips to next year's groups](https://github.com/TDT4295-2019-groupA/planning/wiki/Tips-to-next-year's-groups)
 
 ## SADIE
-[Processing pipeline]()
-[MIDI]()
-[SPI]()
+ - [Processing pipeline](https://github.com/TDT4295-2019-groupA/planning/wiki/Processing-pipeline)
+ - [MIDI](https://github.com/TDT4295-2019-groupA/planning/wiki/MIDI)
+ - [SPI](https://github.com/TDT4295-2019-groupA/planning/wiki/SPI)
 
 ## PCB
-[Layout](https://github.com/TDT4295-2019-groupA/planning/wiki/PCB-layout)
-[Components](https://github.com/TDT4295-2019-groupA/planning/wiki/Komponenter)
-[Sheets](https://github.com/TDT4295-2019-groupA/planning/wiki/Datablader)
-[DAC](https://github.com/TDT4295-2019-groupA/planning/wiki/DAC)
+ - [Layout](https://github.com/TDT4295-2019-groupA/planning/wiki/PCB-layout)
+ - [Components](https://github.com/TDT4295-2019-groupA/planning/wiki/Komponenter)
+ - [Sheets](https://github.com/TDT4295-2019-groupA/planning/wiki/Datablader)
+ - [DAC](https://github.com/TDT4295-2019-groupA/planning/wiki/DAC)
 
 ## MCU
-[Pins]()
-[Flashing]()
-[USB]()
+ - [Pins](https://github.com/TDT4295-2019-groupA/planning/wiki/MCU-Pins)
+ - [Flashing and development](https://github.com/TDT4295-2019-groupA/planning/wiki/MCU-&-flashing)
+ - [USB TODO: write this page this]()
 
 ## FPGA
-[Overview](https://github.com/TDT4295-2019-groupA/planning/wiki/FPGA)
-[Pins]()
+ - [Overview](https://github.com/TDT4295-2019-groupA/planning/wiki/FPGA)
+ - [Pins](https://github.com/TDT4295-2019-groupA/planning/wiki/FPGA-pins)
 
 ## Other
-[Sound theory]
+ - [Sound theory](https://github.com/TDT4295-2019-groupA/planning/wiki/Sound)
 
 
 
