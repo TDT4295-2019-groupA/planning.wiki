@@ -1,4 +1,4 @@
-Noen lenker om spesifikasjonen
+A few links about the specification
 
 https://www.midi.org/specifications-old/item/table-1-summary-of-midi-message
 
@@ -10,6 +10,6 @@ UART/USART for midi:
 
 https://www.avrfreaks.net/forum/sending-midi-notes-using-uart-serial
 
-Kode jeg skrev om midi for et annet projekt:
+MIDI code written for another project.
 
 https://github.com/pbsds/embed_mid/blob/master/convert.py#L40
