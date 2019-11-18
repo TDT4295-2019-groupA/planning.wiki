@@ -6,9 +6,9 @@
  - [ucb-bar chisel3 wiki](https://github.com/ucb-bar/chisel3-wiki)
  - [chisel3 cheatsheet](https://pvv.ntnu.no/~pederbs/dmpro/chisel-cheatsheet3.pdf)
 
-# how to get Vivado working:
+# How to get Vivado working:
 
-[Link](http://pvv.ntnu.no/~pederbs/filer/Xilinx_Vivado_SDK_2019.1_0524_1430.tar.gz)
+[Download](http://pvv.ntnu.no/~pederbs/filer/Xilinx_Vivado_SDK_2019.1_0524_1430.tar.gz)
 
 if on linux, run:
 
@@ -70,7 +70,7 @@ If, for whatever reason, you get an error message saying you're missing libtinfo
 sudo ln -s /usr/lib/libtinfo.so.6 /usr/lib/libtinfo.so.5
 ```
 
-## graphs
+## Graphs
 
 These are written to `graphs/`
 
@@ -78,13 +78,13 @@ These are written to `graphs/`
 make graphs -j4
 ```
 
-## tests
+## Tests
 
 ```sh
 sbt test
 ```
 
-## dump the FIRRTL HDL description
+## Dump the FIRRTL HDL description
 
 ```sh
 sbt "run TopModule TopModule.fir"
