@@ -1,7 +1,10 @@
+# SPI
+ - TODO: Write about SPI-implementation
+
 # SPI packet description
 
-Dette er pakkene sendt fra mikrokontrolleren til FPGA.
-Alt er definert i [reference_implementation.c](https://github.com/TDT4295-2019-groupA/planning/blob/master/reference_implementation.c)
+This is the packets sent from the MCU to the FPGA.
+Everything is defined in [fpga.c](https://github.com/TDT4295-2019-groupA/microcontroller/blob/master/src/fpga.c)
 
 The following is simply a bit more *human readable*.
 
