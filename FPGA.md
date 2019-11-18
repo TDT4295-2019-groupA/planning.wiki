@@ -8,7 +8,7 @@
 
 # how to get Vivado working:
 
-Ask for the download link on slack, just trust me.
+[Link](http://pvv.ntnu.no/~pederbs/filer/Xilinx_Vivado_SDK_2019.1_0524_1430.tar.gz)
 
 if on linux, run:
 
@@ -40,10 +40,10 @@ https://reference.digilentinc.com/learn/software/tutorials/vivado-install-guide/
 
 https://timetoexplore.net/blog/arty-fpga-verilog-01
 
-*(The gui is shit, just do as the section below says)*
+*(The gui is not good, just do as the section below says)*
 
 
-# Running shit, the hacker way
+# Running, the hacker way
 
 *(sadly linux only)*
 
