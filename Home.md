@@ -16,7 +16,7 @@
 ## MCU
  - [Pins](https://github.com/TDT4295-2019-groupA/planning/wiki/MCU-Pins)
  - [Flashing and development](https://github.com/TDT4295-2019-groupA/planning/wiki/MCU-&-flashing)
- - [USB TODO: write this page this]()
+ - [USB](https://github.com/TDT4295-2019-groupA/planning/wiki/USB)
 
 ## FPGA
  - [Overview](https://github.com/TDT4295-2019-groupA/planning/wiki/FPGA)
