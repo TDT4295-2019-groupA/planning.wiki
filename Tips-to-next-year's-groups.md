@@ -4,4 +4,5 @@
   - The FPGAs are all pretty similar, so just pick a balance between size and price. Ours was around the Artix-7, XC7A100TFTG256-1, around 900NOK/ea.
   - The microcontrollers all have different features, so you have to pick based on what you need. For example, if you need USB, pick one with USB capability. It will make your lives a lot easier, only God can save you if you try to bitbang USB.
   - Even though they ARE possible to handsolder, avoid QFN packages. :pensive:
-- For core components, get breakout boards. If your project requires for example a DAC, look at getting an already-manufactured breakout board of it that you can test independently of your PCB. 
+- For core components, get breakout boards. If your project requires for example a DAC, look at getting an already-manufactured breakout board of it that you can test independently of your PCB. [Here's an example of a breakout board.](https://www.adafruit.com/product/935) This lets you get started on testing the component without having to worry that there's an issue with the PCB causing your bugs.
+- Prepare for this course to take over your life the last month, at the very least the last couple of weeks. Embrace it.
