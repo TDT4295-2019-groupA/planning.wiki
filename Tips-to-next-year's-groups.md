@@ -6,3 +6,4 @@
   - Even though they ARE possible to handsolder, avoid QFN packages. :pensive:
 - For core components, get breakout boards. If your project requires for example a DAC, look at getting an already-manufactured breakout board of it that you can test independently of your PCB. [Here's an example of a breakout board.](https://www.adafruit.com/product/935) This lets you get started on testing the component without having to worry that there's an issue with the PCB causing your bugs.
 - Prepare for this course to take over your life the last month, at the very least the last couple of weeks. Embrace it.
+- If the yosys+nextpnr toolchain have progressed enough to be viable when you do your project, look into using it instead of Vivado for synthing the bitfile. It will save a lot of time during synthing. At the time of writing, Project Xray have progressed to only missing documentation of the DSP slices on the artix 7
